@@ -1,0 +1,24 @@
+﻿# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Modelos entrenados (pero puedes subirlos si quieres)
+models_shared/*.pkl
+models_shared/*.pth
+
+# Resultados y logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
